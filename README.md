@@ -1,2 +1,2 @@
 # art4strim
-bottom text
+Nothing to see here.
